@@ -39,7 +39,7 @@ python -m itc_guard --diagnose <export.json>   # what a file contains, no figure
 pytest                          # 555 tests
 ```
 
-**[Live demo](https://itc-guard-bv87nb0k1-aqsa-svgs-projects.vercel.app)** &mdash;
+**[Live demo](https://itc-guard.vercel.app)** &mdash;
 the real interface over a precomputed run of the synthetic sample. No server,
 so nothing can be uploaded to it.
 
