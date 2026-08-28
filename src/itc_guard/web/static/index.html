@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITC Guard</title>
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#8377;</text></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">₹</span>
+    <span class="wordmark">ITC&nbsp;Guard</span>
+  </div>
+  <div class="topbar-right">
+    <span class="local-badge" title="This page is served by a program running on your own computer. Your files are read where they are and are not uploaded to anyone.">
+      <span class="dot"></span> Running locally
+    </span>
+    <button id="theme-toggle" class="icon-button" title="Switch between light and dark" aria-label="Switch theme">◐</button>
+  </div>
+</header>
+
+<nav class="steps" id="steps" hidden>
+  <button class="step" data-goto="load"><span class="n">1</span> Load</button>
+  <button class="step" data-goto="columns"><span class="n">2</span> Confirm columns</button>
+  <button class="step" data-goto="results"><span class="n">3</span> Result</button>
+</nav>
+
+<main>
+
+<!-- ── 1. Load ─────────────────────────────────────────────────────── -->
+<section id="view-load" class="view">
+  <div class="lede">
+    <h1>Which input tax credit is at risk</h1>
+    <p>
+      Reconciles your purchase register against GSTR-2B and says what your
+      suppliers did or did not file &mdash; and, just as often, which questions
+      the data cannot answer.
+    </p>
+    <p class="privacy">
+      Everything happens on this computer. Your files are read here and sent
+      nowhere, and there is no account to make.
+    </p>
+  </div>
+
+  <div class="columns">
+    <div class="panel">
+      <h2>Try it on bundled data</h2>
+      <div id="samples" class="sample-list"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Use your own files</h2>
+      <form id="upload-form">
+        <label class="field">
+          <span class="label">GSTR-2B exports <em>(required)</em></span>
+          <input type="file" name="exports" id="in-exports" accept=".json" multiple required>
+          <span class="hint">
+            More periods is better, not worse. An invoice from a supplier who
+            filed late appears in a later month's 2B &mdash; load one period only
+            and every one of those turns into a false &ldquo;at risk&rdquo;.
+          </span>
+        </label>
+
+        <label class="field">
+          <span class="label">Purchase register</span>
+          <input type="file" name="register_file" id="in-register" accept=".xlsx,.xls,.csv">
+          <span class="hint">
+            Excel or CSV, from any accounting package. Columns are worked out
+            from their content and shown to you before anything is reconciled.
+          </span>
+        </label>
+
+        <label class="field">
+          <span class="label">IMS actions <em>(optional)</em></span>
+          <input type="file" name="ims_file" id="in-ims" accept=".json">
+          <span class="hint">
+            If you rejected invoices in IMS, this stops the tool blaming the
+            supplier for an absence you caused.
+          </span>
+        </label>
+
+        <button type="submit" class="primary">Load these files</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── 2. Confirm columns ──────────────────────────────────────────── -->
+<section id="view-columns" class="view" hidden>
+  <div class="lede">
+    <h1>Confirm the columns</h1>
+    <p>
+      Which column holds what was worked out from the <em>content</em> of each
+      column, not its heading &mdash; headings vary by package, contents do not.
+      Nothing is reconciled until you have looked at this.
+    </p>
+    <p class="warn-inline">
+      A column guessed wrong does not produce an error. It produces a
+      plausible wrong number, which is worse.
+    </p>
+  </div>
+
+  <div id="mapping-meta" class="meta-strip"></div>
+  <div id="mapping-fields" class="mapping"></div>
+
+  <details class="preview-wrap">
+    <summary>Show the first rows of the file as read</summary>
+    <div class="scroll-x"><table id="preview" class="grid"></table></div>
+  </details>
+
+  <div class="actions-bar">
+    <button id="back-to-load" class="ghost">Back</button>
+    <button id="run-reconcile" class="primary">Reconcile</button>
+  </div>
+</section>
+
+<!-- ── 3. Result ───────────────────────────────────────────────────── -->
+<section id="view-results" class="view" hidden>
+  <div id="warnings"></div>
+  <div id="tiles" class="tiles"></div>
+
+  <nav class="tabs" id="tabs"></nav>
+  <div id="tab-body"></div>
+</section>
+
+</main>
+
+<div id="loading" class="loading" hidden>
+  <div class="spinner"></div>
+  <p id="loading-text">Working…</p>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<footer class="foot">
+  <span>ITC Guard &mdash; reconciliation, and an account of what it could not determine.</span>
+  <span id="foot-credit"></span>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

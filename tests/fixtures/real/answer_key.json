@@ -1,0 +1,1449 @@
+{
+  "_comment": [
+    "The GSTINs, trade names, invoice numbers and amounts below are real business data belonging to third parties, not ours and not generated.",
+    "Source: https://github.com/vkWeb/gstr-reconciliation",
+    "        samples/real-world-data/, commit 0d89edd92f066cb829d012d0fbcdff9cbf421ed3",
+    "Copied verbatim and used read-only. See tests/fixtures/real/README.md.",
+    "",
+    "Answer key for the real export/register pair.",
+    "Pairs were proposed on supplier, amount and date proximity",
+    "ONLY. Document numbers were deliberately ignored, because",
+    "that is the field the matcher is being measured on.",
+    "Set each verdict to 'confirmed' or 'rejected' by hand."
+  ],
+  "export": "2b.json",
+  "register": "b2b.csv",
+  "reviewed": true,
+  "proposal_band": "relative band: taxable values within Rs 1.00, or within 25% of the larger",
+  "ceiling_relative_band": 52,
+  "ceiling_strict_band": 39,
+  "register_documents": 69,
+  "portal_documents": 80,
+  "shared_suppliers": [
+    "22AABFD8913A1Z4",
+    "22AACCR6386H1ZA",
+    "22AACFG1974F1ZR",
+    "22AAGHM8532D1ZH",
+    "22AAJFS3817N1ZX",
+    "22AANCA8045R1Z3",
+    "22AANCS7806C1ZH",
+    "22AAQFD5885Q1ZJ",
+    "22ABRPN7104Q1Z5",
+    "22ACIPA6140K1ZZ",
+    "22ACIPJ2401N1ZW",
+    "22ACUPD1894P1ZZ",
+    "22ACZPA6563F1ZI",
+    "22AEQPJ5405G1ZP",
+    "22AEUPM9951J1ZS",
+    "22AGVPP2670G1Z5",
+    "22AGVPP2674C1Z9",
+    "22AJFPM9000Q1Z2",
+    "22ATSPA3620P1ZL",
+    "22BQZPA6774K1Z8",
+    "22CMQPS8044G1ZO",
+    "22HELPS6391C1Z7",
+    "23AAQCS8976A1ZZ",
+    "27AAAAB0959Q1ZC",
+    "27ABDCS6729B1ZD"
+  ],
+  "register_only_suppliers": [
+    "22AADFP3358H1ZF",
+    "22ADCPG7780L1ZF",
+    "22AESPP3517P1ZX",
+    "22AFXPM2103E1ZS",
+    "22AGOPA1542P2ZE",
+    "22AIVPM0554E1ZC",
+    "22AKNPJ2900P1Z2",
+    "22BORPA3142P1ZU"
+  ],
+  "portal_only_suppliers": [
+    "20ABWPK3536G1ZO",
+    "22AAACB2894G1ZX",
+    "22AAACS8577K1ZZ",
+    "22AABCP9222D1ZW",
+    "22AABFC6222H1Z1",
+    "22AADCB2110L1ZA",
+    "22AAEHV9549P1ZA",
+    "22AAKFA7825M1Z8",
+    "22AAMFG4058J1ZB",
+    "22AAVFP0300R1Z0",
+    "22AAZFS0612H1Z7",
+    "22ABEPJ7072N1ZH",
+    "22AIRPB4874C1ZG",
+    "22ATBPC7589G1ZR",
+    "27AAACS8577K2ZO",
+    "27AKBPB0338F1ZT",
+    "27ASYPS2536H1Z1"
+  ],
+  "register_without_candidate": [
+    "2368/2369 (22AACCR6386H1ZA)",
+    "3044 (22AANCA8045R1Z3)",
+    "439 (22AEUPM9951J1ZS)"
+  ],
+  "portal_without_candidate": [
+    "A0005871 (22AAQFD5885Q1ZJ)",
+    "D21/0000489 (22AEUPM9951J1ZS)",
+    "R1/02368/21-22 (22AACCR6386H1ZA)",
+    "R1/02369/21-22 (22AACCR6386H1ZA)"
+  ],
+  "pairs": [
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "27ABDCS6729B1ZD",
+      "register_rows": [
+        27
+      ],
+      "register_number": "1940",
+      "register_date": "2022-01-09",
+      "register_taxable": "969000.00",
+      "register_total_tax": "48450.00",
+      "portal_json_path": "data.docdata.b2b[28].inv[0]",
+      "portal_number": "SS-21-1940",
+      "portal_date": "2022-01-09",
+      "portal_taxable": "969000.00",
+      "portal_total_tax": "48450.00",
+      "taxable_delta": "0.00",
+      "evidence": [
+        "taxable value identical",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as SS-21-1940, our register as 1940 (core 1940); amounts agree to Rs 0.00; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AACCR6386H1ZA",
+      "register_rows": [
+        35
+      ],
+      "register_number": "02306",
+      "register_date": "2022-01-12",
+      "register_taxable": "39508.92",
+      "register_total_tax": "4741.08",
+      "portal_json_path": "data.docdata.b2b[24].inv[0]",
+      "portal_number": "R1/02306/21-22",
+      "portal_date": "2022-01-12",
+      "portal_taxable": "39508.92",
+      "portal_total_tax": "4741.08",
+      "taxable_delta": "0.00",
+      "evidence": [
+        "taxable value identical",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as R1/02306/21-22, our register as 02306 (core 2306); amounts agree to Rs 0.00; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ACIPJ2401N1ZW",
+      "register_rows": [
+        36
+      ],
+      "register_number": "M-8621",
+      "register_date": "2022-01-12",
+      "register_taxable": "138960.00",
+      "register_total_tax": "6948.00",
+      "portal_json_path": "data.docdata.b2b[39].inv[1]",
+      "portal_number": "M8621",
+      "portal_date": "2022-01-12",
+      "portal_taxable": "138960.00",
+      "portal_total_tax": "6948.00",
+      "taxable_delta": "0.00",
+      "evidence": [
+        "taxable value identical",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as M8621, our register as M-8621 (core 8621); amounts agree to Rs 0.00; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "23AAQCS8976A1ZZ",
+      "register_rows": [
+        37
+      ],
+      "register_number": "S-1290",
+      "register_date": "2022-01-12",
+      "register_taxable": "847500.00",
+      "register_total_tax": "42375.00",
+      "portal_json_path": "data.docdata.b2b[35].inv[0]",
+      "portal_number": "S-1290",
+      "portal_date": "2022-01-12",
+      "portal_taxable": "847500.00",
+      "portal_total_tax": "42375.00",
+      "taxable_delta": "0.00",
+      "evidence": [
+        "taxable value identical",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same document number on both sides; amounts agree to Rs 0.00; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ACZPA6563F1ZI",
+      "register_rows": [
+        65
+      ],
+      "register_number": "562",
+      "register_date": "2022-01-28",
+      "register_taxable": "75238.10",
+      "register_total_tax": "3761.90",
+      "portal_json_path": "data.docdata.b2b[34].inv[0]",
+      "portal_number": "562",
+      "portal_date": "2022-01-28",
+      "portal_taxable": "75238.10",
+      "portal_total_tax": "3761.90",
+      "taxable_delta": "0.00",
+      "evidence": [
+        "taxable value identical",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same document number on both sides; amounts agree to Rs 0.00; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ACUPD1894P1ZZ",
+      "register_rows": [
+        71
+      ],
+      "register_number": "117",
+      "register_date": "2022-01-29",
+      "register_taxable": "388000.00",
+      "register_total_tax": "19400.00",
+      "portal_json_path": "data.docdata.b2b[27].inv[0]",
+      "portal_number": "PT/CR/00816",
+      "portal_date": "2022-01-29",
+      "portal_taxable": "388000.00",
+      "portal_total_tax": "19400.00",
+      "taxable_delta": "0.00",
+      "evidence": [
+        "taxable value identical",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same purchase - Rs 388,000.00 and 29 Jan agree exactly on both sides; our register carries an internal serial, the supplier's number is PT/CR/00816"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22HELPS6391C1Z7",
+      "register_rows": [
+        74
+      ],
+      "register_number": "801",
+      "register_date": "2022-01-29",
+      "register_taxable": "288571.42",
+      "register_total_tax": "14428.58",
+      "portal_json_path": "data.docdata.b2b[9].inv[1]",
+      "portal_number": "CR/21-22/801",
+      "portal_date": "2022-01-29",
+      "portal_taxable": "288571.42",
+      "portal_total_tax": "14428.58",
+      "taxable_delta": "0.00",
+      "evidence": [
+        "taxable value identical",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as CR/21-22/801, our register as 801 (core 801); amounts agree to Rs 0.00; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "27AAAAB0959Q1ZC",
+      "register_rows": [
+        70
+      ],
+      "register_number": "SD1151",
+      "register_date": "2022-01-28",
+      "register_taxable": "807500.00",
+      "register_total_tax": "40375.00",
+      "portal_json_path": "data.docdata.b2b[31].inv[0]",
+      "portal_number": "SD1151",
+      "portal_date": "2022-01-29",
+      "portal_taxable": "807500.00",
+      "portal_total_tax": "40375.00",
+      "taxable_delta": "0.00",
+      "evidence": [
+        "taxable value identical",
+        "tax identical",
+        "1 day(s) apart"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "same document number on both sides; amounts agree to Rs 0.00; 1 day(s) apart"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AACFG1974F1ZR",
+      "register_rows": [
+        48
+      ],
+      "register_number": "3497",
+      "register_date": "2022-01-19",
+      "register_taxable": "94404.76",
+      "register_total_tax": "4720.24",
+      "portal_json_path": "data.docdata.b2b[5].inv[1]",
+      "portal_number": "GT/CR/3497",
+      "portal_date": "2022-01-19",
+      "portal_taxable": "94404.75",
+      "portal_total_tax": "4720.24",
+      "taxable_delta": "-0.01",
+      "evidence": [
+        "taxable value within 0.01",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as GT/CR/3497, our register as 3497 (core 3497); amounts agree to Rs 0.01; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ATSPA3620P1ZL",
+      "register_rows": [
+        14
+      ],
+      "register_number": "1702",
+      "register_date": "2022-01-07",
+      "register_taxable": "96190.48",
+      "register_total_tax": "4809.52",
+      "portal_json_path": "data.docdata.b2b[0].inv[0]",
+      "portal_number": "1702",
+      "portal_date": "2022-01-07",
+      "portal_taxable": "96190.50",
+      "portal_total_tax": "4809.52",
+      "taxable_delta": "0.02",
+      "evidence": [
+        "taxable value within 0.02",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same document number on both sides; amounts agree to Rs 0.02; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AJFPM9000Q1Z2",
+      "register_rows": [
+        45
+      ],
+      "register_number": "B/1654",
+      "register_date": "2022-01-18",
+      "register_taxable": "34142.86",
+      "register_total_tax": "4097.14",
+      "portal_json_path": "data.docdata.b2b[18].inv[0]",
+      "portal_number": "B/1654",
+      "portal_date": "2022-01-18",
+      "portal_taxable": "34142.88",
+      "portal_total_tax": "4097.14",
+      "taxable_delta": "0.02",
+      "evidence": [
+        "taxable value within 0.02",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same document number on both sides; amounts agree to Rs 0.02; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AAGHM8532D1ZH",
+      "register_rows": [
+        59
+      ],
+      "register_number": "0820",
+      "register_date": "2022-01-28",
+      "register_taxable": "155047.62",
+      "register_total_tax": "7752.38",
+      "portal_json_path": "data.docdata.b2b[38].inv[2]",
+      "portal_number": "KMS/21-22/0820",
+      "portal_date": "2022-01-28",
+      "portal_taxable": "155047.60",
+      "portal_total_tax": "7752.38",
+      "taxable_delta": "-0.02",
+      "evidence": [
+        "taxable value within 0.02",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as KMS/21-22/0820, our register as 0820 (core 820); amounts agree to Rs 0.02; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AABFD8913A1Z4",
+      "register_rows": [
+        40
+      ],
+      "register_number": "13199",
+      "register_date": "2022-01-15",
+      "register_taxable": "57428.58",
+      "register_total_tax": "2871.42",
+      "portal_json_path": "data.docdata.b2b[37].inv[0]",
+      "portal_number": "13199",
+      "portal_date": "2022-01-15",
+      "portal_taxable": "57428.55",
+      "portal_total_tax": "2871.42",
+      "taxable_delta": "-0.03",
+      "evidence": [
+        "taxable value within 0.03",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same document number on both sides; amounts agree to Rs 0.03; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AGVPP2674C1Z9",
+      "register_rows": [
+        29
+      ],
+      "register_number": "1276",
+      "register_date": "2022-01-10",
+      "register_taxable": "67904.76",
+      "register_total_tax": "3395.24",
+      "portal_json_path": "data.docdata.b2b[13].inv[2]",
+      "portal_number": "GTR-GST-1276",
+      "portal_date": "2022-01-10",
+      "portal_taxable": "67904.80",
+      "portal_total_tax": "3395.24",
+      "taxable_delta": "0.04",
+      "evidence": [
+        "taxable value within 0.04",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as GTR-GST-1276, our register as 1276 (core 1276); amounts agree to Rs 0.04; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AGVPP2674C1Z9",
+      "register_rows": [
+        42
+      ],
+      "register_number": "1315",
+      "register_date": "2022-01-18",
+      "register_taxable": "61017.14",
+      "register_total_tax": "3050.86",
+      "portal_json_path": "data.docdata.b2b[13].inv[4]",
+      "portal_number": "GTR-GST-1315",
+      "portal_date": "2022-01-18",
+      "portal_taxable": "61017.18",
+      "portal_total_tax": "3050.86",
+      "taxable_delta": "0.04",
+      "evidence": [
+        "taxable value within 0.04",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as GTR-GST-1315, our register as 1315 (core 1315); amounts agree to Rs 0.04; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AEQPJ5405G1ZP",
+      "register_rows": [
+        43
+      ],
+      "register_number": "5301",
+      "register_date": "2022-01-18",
+      "register_taxable": "107580.94",
+      "register_total_tax": "5379.06",
+      "portal_json_path": "data.docdata.b2b[4].inv[2]",
+      "portal_number": "GST-5301",
+      "portal_date": "2022-01-18",
+      "portal_taxable": "107581.00",
+      "portal_total_tax": "5379.06",
+      "taxable_delta": "0.06",
+      "evidence": [
+        "taxable value within 0.06",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as GST-5301, our register as 5301 (core 5301); amounts agree to Rs 0.06; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AGVPP2674C1Z9",
+      "register_rows": [
+        6
+      ],
+      "register_number": "1234",
+      "register_date": "2022-01-05",
+      "register_taxable": "26445.22",
+      "register_total_tax": "1322.28",
+      "portal_json_path": "data.docdata.b2b[13].inv[1]",
+      "portal_number": "GTR-GST-1234",
+      "portal_date": "2022-01-05",
+      "portal_taxable": "26445.29",
+      "portal_total_tax": "1322.28",
+      "taxable_delta": "0.07",
+      "evidence": [
+        "taxable value within 0.07",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as GTR-GST-1234, our register as 1234 (core 1234); amounts agree to Rs 0.07; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AGVPP2670G1Z5",
+      "register_rows": [
+        39
+      ],
+      "register_number": "02487",
+      "register_date": "2022-01-15",
+      "register_taxable": "54571.42",
+      "register_total_tax": "2728.58",
+      "portal_json_path": "data.docdata.b2b[21].inv[0]",
+      "portal_number": "STR/2122/02487",
+      "portal_date": "2022-01-15",
+      "portal_taxable": "54571.50",
+      "portal_total_tax": "2728.58",
+      "taxable_delta": "0.08",
+      "evidence": [
+        "taxable value within 0.08",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as STR/2122/02487, our register as 02487 (core 2487); amounts agree to Rs 0.08; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AABFD8913A1Z4",
+      "register_rows": [
+        56
+      ],
+      "register_number": "13497",
+      "register_date": "2022-01-27",
+      "register_taxable": "191428.58",
+      "register_total_tax": "9571.42",
+      "portal_json_path": "data.docdata.b2b[37].inv[1]",
+      "portal_number": "13497",
+      "portal_date": "2022-01-27",
+      "portal_taxable": "191428.50",
+      "portal_total_tax": "9571.44",
+      "taxable_delta": "-0.08",
+      "evidence": [
+        "taxable value within 0.08",
+        "tax within 0.02",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same document number on both sides; amounts agree to Rs 0.08; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22CMQPS8044G1ZO",
+      "register_rows": [
+        62,
+        63
+      ],
+      "register_number": "3125",
+      "register_date": "2022-01-28",
+      "register_taxable": "40358.26",
+      "register_total_tax": "4529.66",
+      "portal_json_path": "data.docdata.b2b[11].inv[3]",
+      "portal_number": "CR/21-22/3125",
+      "portal_date": "2022-01-28",
+      "portal_taxable": "40358.34",
+      "portal_total_tax": "4529.66",
+      "taxable_delta": "0.08",
+      "evidence": [
+        "taxable value within 0.08",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 2,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as CR/21-22/3125, our register as 3125 (core 3125); amounts agree to Rs 0.08; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AEQPJ5405G1ZP",
+      "register_rows": [
+        17
+      ],
+      "register_number": "5047",
+      "register_date": "2022-01-07",
+      "register_taxable": "195238.10",
+      "register_total_tax": "9761.90",
+      "portal_json_path": "data.docdata.b2b[4].inv[0]",
+      "portal_number": "GST-5047",
+      "portal_date": "2022-01-07",
+      "portal_taxable": "195238.00",
+      "portal_total_tax": "9761.90",
+      "taxable_delta": "-0.10",
+      "evidence": [
+        "taxable value within 0.10",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as GST-5047, our register as 5047 (core 5047); amounts agree to Rs 0.10; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AACFG1974F1ZR",
+      "register_rows": [
+        64
+      ],
+      "register_number": "3594",
+      "register_date": "2022-01-28",
+      "register_taxable": "95238.10",
+      "register_total_tax": "4761.90",
+      "portal_json_path": "data.docdata.b2b[5].inv[3]",
+      "portal_number": "GT/CR/3594",
+      "portal_date": "2022-01-28",
+      "portal_taxable": "95238.00",
+      "portal_total_tax": "4761.90",
+      "taxable_delta": "-0.10",
+      "evidence": [
+        "taxable value within 0.10",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as GT/CR/3594, our register as 3594 (core 3594); amounts agree to Rs 0.10; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AJFPM9000Q1Z2",
+      "register_rows": [
+        76
+      ],
+      "register_number": "B/1724",
+      "register_date": "2022-01-29",
+      "register_taxable": "101072.32",
+      "register_total_tax": "12128.68",
+      "portal_json_path": "data.docdata.b2b[18].inv[1]",
+      "portal_number": "B/1724",
+      "portal_date": "2022-01-29",
+      "portal_taxable": "101072.43",
+      "portal_total_tax": "12128.70",
+      "taxable_delta": "0.11",
+      "evidence": [
+        "taxable value within 0.11",
+        "tax within 0.02",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same document number on both sides; amounts agree to Rs 0.11; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AACFG1974F1ZR",
+      "register_rows": [
+        16
+      ],
+      "register_number": "3337",
+      "register_date": "2022-01-07",
+      "register_taxable": "61142.86",
+      "register_total_tax": "3057.14",
+      "portal_json_path": "data.docdata.b2b[5].inv[0]",
+      "portal_number": "GT/CR/3337",
+      "portal_date": "2022-01-07",
+      "portal_taxable": "61143.00",
+      "portal_total_tax": "3057.16",
+      "taxable_delta": "0.14",
+      "evidence": [
+        "taxable value within 0.14",
+        "tax within 0.02",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as GT/CR/3337, our register as 3337 (core 3337); amounts agree to Rs 0.14; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ABRPN7104Q1Z5",
+      "register_rows": [
+        2
+      ],
+      "register_number": "2074",
+      "register_date": "2022-01-04",
+      "register_taxable": "20838.10",
+      "register_total_tax": "1041.90",
+      "portal_json_path": "data.docdata.b2b[6].inv[0]",
+      "portal_number": "GST/21-22/2074",
+      "portal_date": "2022-01-04",
+      "portal_taxable": "20838.25",
+      "portal_total_tax": "1041.92",
+      "taxable_delta": "0.15",
+      "evidence": [
+        "taxable value within 0.15",
+        "tax within 0.02",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as GST/21-22/2074, our register as 2074 (core 2074); amounts agree to Rs 0.15; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AAJFS3817N1ZX",
+      "register_rows": [
+        23,
+        24,
+        25
+      ],
+      "register_number": "30767",
+      "register_date": "2022-01-08",
+      "register_taxable": "28372.25",
+      "register_total_tax": "3716.36",
+      "portal_json_path": "data.docdata.b2b[42].inv[0]",
+      "portal_number": "DIBL012322130767",
+      "portal_date": "2022-01-08",
+      "portal_taxable": "28372.40",
+      "portal_total_tax": "3716.36",
+      "taxable_delta": "0.15",
+      "evidence": [
+        "taxable value within 0.15",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "same purchase - our 30767 closes the supplier's DIBL012322130767, same day, and three register lines roll up to within 15 paise"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AGVPP2674C1Z9",
+      "register_rows": [
+        5
+      ],
+      "register_number": "1233",
+      "register_date": "2022-01-05",
+      "register_taxable": "113938.10",
+      "register_total_tax": "5696.90",
+      "portal_json_path": "data.docdata.b2b[13].inv[0]",
+      "portal_number": "GTR-GST-1233",
+      "portal_date": "2022-01-05",
+      "portal_taxable": "113938.26",
+      "portal_total_tax": "5696.90",
+      "taxable_delta": "0.16",
+      "evidence": [
+        "taxable value within 0.16",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as GTR-GST-1233, our register as 1233 (core 1233); amounts agree to Rs 0.16; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22HELPS6391C1Z7",
+      "register_rows": [
+        78
+      ],
+      "register_number": "810",
+      "register_date": "2022-01-31",
+      "register_taxable": "58971.42",
+      "register_total_tax": "2948.58",
+      "portal_json_path": "data.docdata.b2b[9].inv[3]",
+      "portal_number": "CR/21-22/810",
+      "portal_date": "2022-01-31",
+      "portal_taxable": "58971.60",
+      "portal_total_tax": "2948.58",
+      "taxable_delta": "0.18",
+      "evidence": [
+        "taxable value within 0.18",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as CR/21-22/810, our register as 810 (core 810); amounts agree to Rs 0.18; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ACIPA6140K1ZZ",
+      "register_rows": [
+        50
+      ],
+      "register_number": "1852",
+      "register_date": "2022-01-20",
+      "register_taxable": "4723.80",
+      "register_total_tax": "236.20",
+      "portal_json_path": "data.docdata.b2b[36].inv[1]",
+      "portal_number": "DTS/1852/2021-22",
+      "portal_date": "2022-01-20",
+      "portal_taxable": "4724.00",
+      "portal_total_tax": "236.20",
+      "taxable_delta": "0.20",
+      "evidence": [
+        "taxable value within 0.20",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as DTS/1852/2021-22, our register as 1852 (core 1852); amounts agree to Rs 0.20; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AEQPJ5405G1ZP",
+      "register_rows": [
+        33
+      ],
+      "register_number": "5132",
+      "register_date": "2022-01-10",
+      "register_taxable": "201904.76",
+      "register_total_tax": "10095.24",
+      "portal_json_path": "data.docdata.b2b[4].inv[1]",
+      "portal_number": "GST-5132",
+      "portal_date": "2022-01-10",
+      "portal_taxable": "201905.00",
+      "portal_total_tax": "10095.26",
+      "taxable_delta": "0.24",
+      "evidence": [
+        "taxable value within 0.24",
+        "tax within 0.02",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as GST-5132, our register as 5132 (core 5132); amounts agree to Rs 0.24; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ABRPN7104Q1Z5",
+      "register_rows": [
+        51
+      ],
+      "register_number": "2335",
+      "register_date": "2022-01-22",
+      "register_taxable": "29904.76",
+      "register_total_tax": "1495.24",
+      "portal_json_path": "data.docdata.b2b[6].inv[1]",
+      "portal_number": "GST/21-22/2335",
+      "portal_date": "2022-01-22",
+      "portal_taxable": "29905.00",
+      "portal_total_tax": "1495.26",
+      "taxable_delta": "0.24",
+      "evidence": [
+        "taxable value within 0.24",
+        "tax within 0.02",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as GST/21-22/2335, our register as 2335 (core 2335); amounts agree to Rs 0.24; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ACIPA6140K1ZZ",
+      "register_rows": [
+        21
+      ],
+      "register_number": "1773",
+      "register_date": "2022-01-08",
+      "register_taxable": "7085.72",
+      "register_total_tax": "354.28",
+      "portal_json_path": "data.docdata.b2b[36].inv[0]",
+      "portal_number": "DTS/1773/2021-22",
+      "portal_date": "2022-01-08",
+      "portal_taxable": "7086.00",
+      "portal_total_tax": "354.30",
+      "taxable_delta": "0.28",
+      "evidence": [
+        "taxable value within 0.28",
+        "tax within 0.02",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as DTS/1773/2021-22, our register as 1773 (core 1773); amounts agree to Rs 0.28; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22CMQPS8044G1ZO",
+      "register_rows": [
+        32
+      ],
+      "register_number": "2948",
+      "register_date": "2022-01-10",
+      "register_taxable": "272380.94",
+      "register_total_tax": "13619.06",
+      "portal_json_path": "data.docdata.b2b[11].inv[1]",
+      "portal_number": "CR/21-22/2948",
+      "portal_date": "2022-01-10",
+      "portal_taxable": "272381.25",
+      "portal_total_tax": "13619.06",
+      "taxable_delta": "0.31",
+      "evidence": [
+        "taxable value within 0.31",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as CR/21-22/2948, our register as 2948 (core 2948); amounts agree to Rs 0.31; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22HELPS6391C1Z7",
+      "register_rows": [
+        75
+      ],
+      "register_number": "807",
+      "register_date": "2022-01-29",
+      "register_taxable": "368838.08",
+      "register_total_tax": "18441.92",
+      "portal_json_path": "data.docdata.b2b[9].inv[2]",
+      "portal_number": "CR/21-22/807",
+      "portal_date": "2022-01-29",
+      "portal_taxable": "368838.40",
+      "portal_total_tax": "18441.92",
+      "taxable_delta": "0.32",
+      "evidence": [
+        "taxable value within 0.32",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as CR/21-22/807, our register as 807 (core 807); amounts agree to Rs 0.32; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AANCA8045R1Z3",
+      "register_rows": [
+        31
+      ],
+      "register_number": "2872",
+      "register_date": "2022-01-10",
+      "register_taxable": "20153.16",
+      "register_total_tax": "1007.64",
+      "portal_json_path": "data.docdata.b2b[41].inv[0]",
+      "portal_number": "RPR/21-22/2872",
+      "portal_date": "2022-01-10",
+      "portal_taxable": "20152.80",
+      "portal_total_tax": "1007.64",
+      "taxable_delta": "-0.36",
+      "evidence": [
+        "taxable value within 0.36",
+        "tax identical",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as RPR/21-22/2872, our register as 2872 (core 2872); amounts agree to Rs 0.36; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AAGHM8532D1ZH",
+      "register_rows": [
+        28
+      ],
+      "register_number": "0739",
+      "register_date": "2022-01-10",
+      "register_taxable": "210952.38",
+      "register_total_tax": "10547.62",
+      "portal_json_path": "data.docdata.b2b[38].inv[0]",
+      "portal_number": "KMS/21-22/0739",
+      "portal_date": "2022-01-10",
+      "portal_taxable": "210952.00",
+      "portal_total_tax": "10547.60",
+      "taxable_delta": "-0.38",
+      "evidence": [
+        "taxable value within 0.38",
+        "tax within 0.02",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as KMS/21-22/0739, our register as 0739 (core 739); amounts agree to Rs 0.38; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AANCS7806C1ZH",
+      "register_rows": [
+        22
+      ],
+      "register_number": "3013",
+      "register_date": "2022-01-08",
+      "register_taxable": "403809.52",
+      "register_total_tax": "20190.48",
+      "portal_json_path": "data.docdata.b2b[32].inv[1]",
+      "portal_number": "SKS/2122/3013",
+      "portal_date": "2022-01-08",
+      "portal_taxable": "403810.00",
+      "portal_total_tax": "20190.52",
+      "taxable_delta": "0.48",
+      "evidence": [
+        "taxable value within 0.48",
+        "tax within 0.04",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": true,
+      "within_strict_band": true,
+      "reason": "supplier files it as SKS/2122/3013, our register as 3013 (core 3013); amounts agree to Rs 0.48; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AACFG1974F1ZR",
+      "register_rows": [
+        57
+      ],
+      "register_number": "3592",
+      "register_date": "2022-01-27",
+      "register_taxable": "68514.28",
+      "register_total_tax": "3425.72",
+      "portal_json_path": "data.docdata.b2b[5].inv[2]",
+      "portal_number": "GT/CR/3592",
+      "portal_date": "2022-01-27",
+      "portal_taxable": "68515.20",
+      "portal_total_tax": "3425.76",
+      "taxable_delta": "0.92",
+      "evidence": [
+        "taxable value within 0.92",
+        "tax within 0.04",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "supplier files it as GT/CR/3592, our register as 3592 (core 3592); amounts agree to Rs 0.92; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AANCS7806C1ZH",
+      "register_rows": [
+        15
+      ],
+      "register_number": "2992",
+      "register_date": "2022-01-07",
+      "register_taxable": "1292231.78",
+      "register_total_tax": "64611.62",
+      "portal_json_path": "data.docdata.b2b[32].inv[0]",
+      "portal_number": "SKS/2122/2992",
+      "portal_date": "2022-01-07",
+      "portal_taxable": "1292230.65",
+      "portal_total_tax": "64611.54",
+      "taxable_delta": "-1.13",
+      "evidence": [
+        "taxable value differs by -1.13 (0.0%) - check this one",
+        "tax within 0.08",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as SKS/2122/2992, our register as 2992 (core 2992); Rs 1.13 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22BQZPA6774K1Z8",
+      "register_rows": [
+        73
+      ],
+      "register_number": "34728",
+      "register_date": "2022-01-29",
+      "register_taxable": "20110.93",
+      "register_total_tax": "3619.98",
+      "portal_json_path": "data.docdata.b2b[29].inv[0]",
+      "portal_number": "O711534728",
+      "portal_date": "2022-01-29",
+      "portal_taxable": "20113.38",
+      "portal_total_tax": "3620.40",
+      "taxable_delta": "2.45",
+      "evidence": [
+        "taxable value differs by +2.45 (0.0%) - check this one",
+        "tax within 0.42",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "same purchase - our 34728 is the closing digits of the supplier's O711534728, same day, Rs 2.45 apart"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22HELPS6391C1Z7",
+      "register_rows": [
+        44
+      ],
+      "register_number": "762",
+      "register_date": "2022-01-18",
+      "register_taxable": "140480.00",
+      "register_total_tax": "7024.00",
+      "portal_json_path": "data.docdata.b2b[9].inv[0]",
+      "portal_number": "CR/21-22/762",
+      "portal_date": "2022-01-18",
+      "portal_taxable": "140476.00",
+      "portal_total_tax": "7023.80",
+      "taxable_delta": "-4.00",
+      "evidence": [
+        "taxable value differs by -4.00 (0.0%) - check this one",
+        "tax within 0.20",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as CR/21-22/762, our register as 762 (core 762); Rs 4.00 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AAGHM8532D1ZH",
+      "register_rows": [
+        41
+      ],
+      "register_number": "0784",
+      "register_date": "2022-01-18",
+      "register_taxable": "140468.58",
+      "register_total_tax": "7023.42",
+      "portal_json_path": "data.docdata.b2b[38].inv[1]",
+      "portal_number": "KMS/21-22/0784",
+      "portal_date": "2022-01-18",
+      "portal_taxable": "140476.00",
+      "portal_total_tax": "7023.80",
+      "taxable_delta": "7.42",
+      "evidence": [
+        "taxable value differs by +7.42 (0.0%) - check this one",
+        "tax within 0.38",
+        "dates identical"
+      ],
+      "alternatives": 1,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as KMS/21-22/0784, our register as 0784 (core 784); Rs 7.42 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ACIPJ2401N1ZW",
+      "register_rows": [
+        26
+      ],
+      "register_number": "M8536",
+      "register_date": "2022-01-08",
+      "register_taxable": "38523.06",
+      "register_total_tax": "1926.14",
+      "portal_json_path": "data.docdata.b2b[39].inv[0]",
+      "portal_number": "M8536",
+      "portal_date": "2022-01-08",
+      "portal_taxable": "38504.64",
+      "portal_total_tax": "1925.24",
+      "taxable_delta": "-18.42",
+      "evidence": [
+        "taxable value differs by -18.42 (0.0%) - check this one",
+        "tax within 0.90",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "same document number on both sides; Rs 18.42 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ACIPJ2401N1ZW",
+      "register_rows": [
+        54
+      ],
+      "register_number": "M8698",
+      "register_date": "2022-01-24",
+      "register_taxable": "9929.30",
+      "register_total_tax": "496.50",
+      "portal_json_path": "data.docdata.b2b[39].inv[2]",
+      "portal_number": "M8698",
+      "portal_date": "2022-01-24",
+      "portal_taxable": "9864.51",
+      "portal_total_tax": "541.50",
+      "taxable_delta": "-64.79",
+      "evidence": [
+        "taxable value differs by -64.79 (0.7%) - check this one",
+        "tax differs by +45.00",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "same document number on both sides; Rs 64.79 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22ACIPJ2401N1ZW",
+      "register_rows": [
+        68,
+        69
+      ],
+      "register_number": "M8753",
+      "register_date": "2022-01-28",
+      "register_taxable": "26370.30",
+      "register_total_tax": "1208.50",
+      "portal_json_path": "data.docdata.b2b[39].inv[3]",
+      "portal_number": "M8753",
+      "portal_date": "2022-01-28",
+      "portal_taxable": "26264.50",
+      "portal_total_tax": "1313.22",
+      "taxable_delta": "-105.80",
+      "evidence": [
+        "taxable value differs by -105.80 (0.4%) - check this one",
+        "tax differs by +104.72",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "same document number on both sides; Rs 105.80 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22CMQPS8044G1ZO",
+      "register_rows": [
+        7,
+        8
+      ],
+      "register_number": "2900",
+      "register_date": "2022-01-05",
+      "register_taxable": "38248.08",
+      "register_total_tax": "2795.92",
+      "portal_json_path": "data.docdata.b2b[11].inv[0]",
+      "portal_number": "CR/21-22/2900",
+      "portal_date": "2022-01-05",
+      "portal_taxable": "38128.27",
+      "portal_total_tax": "2915.78",
+      "taxable_delta": "-119.81",
+      "evidence": [
+        "taxable value differs by -119.81 (0.3%) - check this one",
+        "tax differs by +119.86",
+        "dates identical"
+      ],
+      "alternatives": 2,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as CR/21-22/2900, our register as 2900 (core 2900); Rs 119.81 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AEQPJ5405G1ZP",
+      "register_rows": [
+        55
+      ],
+      "register_number": "5456",
+      "register_date": "2022-01-25",
+      "register_taxable": "60638.08",
+      "register_total_tax": "3031.92",
+      "portal_json_path": "data.docdata.b2b[4].inv[3]",
+      "portal_number": "GST-5456",
+      "portal_date": "2022-01-25",
+      "portal_taxable": "60771.60",
+      "portal_total_tax": "3038.58",
+      "taxable_delta": "133.52",
+      "evidence": [
+        "taxable value differs by +133.52 (0.2%) - check this one",
+        "tax differs by +6.66",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as GST-5456, our register as 5456 (core 5456); Rs 133.52 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AANCA8045R1Z3",
+      "register_rows": [
+        53
+      ],
+      "register_number": "2987",
+      "register_date": "2022-01-24",
+      "register_taxable": "7929.90",
+      "register_total_tax": "396.50",
+      "portal_json_path": "data.docdata.b2b[41].inv[1]",
+      "portal_number": "RPR/21-22/2987",
+      "portal_date": "2022-01-24",
+      "portal_taxable": "8326.40",
+      "portal_total_tax": "416.32",
+      "taxable_delta": "396.50",
+      "evidence": [
+        "taxable value differs by +396.50 (4.8%) - check this one",
+        "tax differs by +19.82",
+        "dates identical"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as RPR/21-22/2987, our register as 2987 (core 2987); Rs 396.50 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AAQFD5885Q1ZJ",
+      "register_rows": [
+        77
+      ],
+      "register_number": "6491",
+      "register_date": "2022-01-31",
+      "register_taxable": "27685.72",
+      "register_total_tax": "1384.28",
+      "portal_json_path": "data.docdata.b2b[3].inv[2]",
+      "portal_number": "A0006491",
+      "portal_date": "2022-01-31",
+      "portal_taxable": "28188.00",
+      "portal_total_tax": "1409.40",
+      "taxable_delta": "502.28",
+      "evidence": [
+        "taxable value differs by +502.28 (1.8%) - check this one",
+        "tax differs by +25.12",
+        "dates identical"
+      ],
+      "alternatives": 2,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as A0006491, our register as 6491 (core 6491); Rs 502.28 gap is a discrepancy to resolve with them, not a different invoice; same date"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AGVPP2674C1Z9",
+      "register_rows": [
+        30
+      ],
+      "register_number": "1281",
+      "register_date": "2022-01-10",
+      "register_taxable": "152382.86",
+      "register_total_tax": "7619.14",
+      "portal_json_path": "data.docdata.b2b[13].inv[3]",
+      "portal_number": "GTR-GST-1281",
+      "portal_date": "2022-01-11",
+      "portal_taxable": "152385.66",
+      "portal_total_tax": "7619.28",
+      "taxable_delta": "2.80",
+      "evidence": [
+        "taxable value differs by +2.80 (0.0%) - check this one",
+        "tax within 0.14",
+        "1 day(s) apart"
+      ],
+      "alternatives": 0,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as GTR-GST-1281, our register as 1281 (core 1281); Rs 2.80 gap is a discrepancy to resolve with them, not a different invoice; 1 day(s) apart"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22AAQFD5885Q1ZJ",
+      "register_rows": [
+        9
+      ],
+      "register_number": "5678",
+      "register_date": "2022-01-05",
+      "register_taxable": "26828.56",
+      "register_total_tax": "1341.44",
+      "portal_json_path": "data.docdata.b2b[3].inv[0]",
+      "portal_number": "A0005678",
+      "portal_date": "2022-01-08",
+      "portal_taxable": "26850.00",
+      "portal_total_tax": "1342.50",
+      "taxable_delta": "21.44",
+      "evidence": [
+        "taxable value differs by +21.44 (0.1%) - check this one",
+        "tax differs by +1.06",
+        "3 day(s) apart"
+      ],
+      "alternatives": 2,
+      "unambiguous": false,
+      "within_strict_band": false,
+      "reason": "supplier files it as A0005678, our register as 5678 (core 5678); Rs 21.44 gap is a discrepancy to resolve with them, not a different invoice; 3 day(s) apart"
+    },
+    {
+      "verdict": "confirmed",
+      "supplier_gstin": "22CMQPS8044G1ZO",
+      "register_rows": [
+        60,
+        61
+      ],
+      "register_number": "3026",
+      "register_date": "2022-01-28",
+      "register_taxable": "40471.42",
+      "register_total_tax": "3031.58",
+      "portal_json_path": "data.docdata.b2b[11].inv[2]",
+      "portal_number": "CR/21-22/3026",
+      "portal_date": "2022-01-18",
+      "portal_taxable": "40471.50",
+      "portal_total_tax": "3031.58",
+      "taxable_delta": "0.08",
+      "evidence": [
+        "taxable value within 0.08",
+        "tax identical",
+        "10 day(s) apart"
+      ],
+      "alternatives": 2,
+      "unambiguous": false,
+      "within_strict_band": true,
+      "reason": "same invoice - number matches exactly and the amounts are 8 paise apart; the 10-day date gap is a keying error in one of the two records, worth chasing separately"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "itc-guard"
+version = "0.1.0"
+description = "GSTR-2B vs purchase register reconciliation for Indian MSMEs"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "rapidfuzz>=3.14",
+    "python-dateutil>=2.9",
+    "pydantic>=2.7",
+    "openpyxl>=3.1",
+    # The local web application. Runs on loopback on the user's own machine;
+    # nothing here implies a hosted service.
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "python-multipart>=0.0.9",
+]
+
+# duckdb deliberately omitted. Pandas covers single-GSTIN monthly volumes
+# (hundreds to low thousands of rows). Revisit only for multi-year,
+# multi-GSTIN data.
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov"]
+# Drives a real browser. Without these the browser tests skip loudly rather
+# than passing vacuously - the whole point of them is that Python-level tests
+# cannot see whether the page works.
+#   pip install -e ".[browser]" && python -m playwright install chromium
+browser = ["playwright>=1.40"]
+# The original Streamlit prototype, kept working but no longer the front end.
+streamlit = ["streamlit>=1.36"]
+
+[project.scripts]
+itc-guard = "itc_guard.web.__main__:main"
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/itc_guard/web/static" = "itc_guard/web/static"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/itc_guard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q --strict-markers"

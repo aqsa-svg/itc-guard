@@ -1,0 +1,30 @@
+# Third-party data this project uses but does not redistribute.
+# A genuine GSTR-2B and its purchase register, from a repository that states
+# no licence. Fetch them with:  python tools/fetch_real_fixture.py
+# Everything else in tests/fixtures/real/ is our own work and is committed:
+# the answer key with its hand-confirmed verdicts, the column mapping, the
+# review sheet, and the README recording where the data came from.
+tests/fixtures/real/2b.json
+tests/fixtures/real/b2b.csv
+
+# Built demo. Reproducible with:  python tools/build_demo.py
+dist/
+
+# Deployment link, specific to one Vercel account.
+.vercel/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

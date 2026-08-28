@@ -1,0 +1,1 @@
+"""ITC Guard normalize."""

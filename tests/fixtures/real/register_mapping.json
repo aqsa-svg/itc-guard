@@ -1,0 +1,35 @@
+{
+  "_comment": [
+    "The column mapping a person confirmed for b2b.csv, recorded so every",
+    "run against this register uses the same one. This is the output of the",
+    "confirm-the-mapping step, not an inference: schema inference gets four",
+    "of these wrong, which is why the step exists.",
+    "Columns are 0-based indexes into the header row.",
+    "There is deliberately no supplier_name: this register has no such",
+    "column, and inference proposing 'Place Of Supply' for it was a fault."
+  ],
+  "file": "b2b.csv",
+  "header_row": 0,
+  "columns": {
+    "supplier_gstin": 0,
+    "document_number": 1,
+    "document_date": 2,
+    "total": 3,
+    "taxable_value": 8,
+    "igst": 9,
+    "cgst": 10,
+    "sgst": 11,
+    "cess": 12
+  },
+  "unmapped": {
+    "4": "Place Of Supply - not a field this tool models",
+    "5": "Reverse Charge - the portal states this; the register is not trusted for it",
+    "6": "Invoice Type - all values 'Regular'",
+    "7": "Rate - per-line tax rate, implicit in the amounts",
+    "13": "Eligibility For ITC - 'Inputs'; eligibility is taken from the portal only",
+    "14": "Availed ITC Integrated Tax - what was claimed, not what was invoiced",
+    "15": "Availed ITC Central Tax - as above",
+    "16": "Availed ITC State/UT Tax - as above",
+    "17": "Availed ITC Cess - as above"
+  }
+}

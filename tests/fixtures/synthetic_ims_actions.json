@@ -1,0 +1,51 @@
+{
+  "_synthetic": true,
+  "gstin": "29AABCI1234A1Z7",
+  "actions": [
+    {
+      "ctin": "29AAFCP5566L1ZQ",
+      "doc_num": "INV/2027/119",
+      "doc_dt": "09-02-2027",
+      "doc_typ": "INV",
+      "action": "REJECTED",
+      "action_dt": "21-03-2027",
+      "remarks": "rate dispute raised with supplier"
+    },
+    {
+      "ctin": "29AAFCP5566L1ZQ",
+      "doc_num": "INV/2027/124",
+      "doc_dt": "13-05-2027",
+      "doc_typ": "INV",
+      "action": "REJECTED",
+      "action_dt": "22-06-2027",
+      "remarks": "rate dispute raised with supplier"
+    },
+    {
+      "ctin": "29AABCS1429B1ZQ",
+      "doc_num": "INV/2026/119",
+      "doc_dt": "20-11-2026",
+      "doc_typ": "INV",
+      "action": "REJECTED",
+      "action_dt": "30-12-2026",
+      "remarks": "rate dispute raised with supplier"
+    },
+    {
+      "ctin": "24AAHCG3344M1ZH",
+      "doc_num": "110",
+      "doc_dt": "14-07-2026",
+      "doc_typ": "INV",
+      "action": "PENDING",
+      "action_dt": "23-08-2026",
+      "remarks": "awaiting goods receipt confirmation"
+    },
+    {
+      "ctin": "27AACCM9910H1ZD",
+      "doc_num": "GST-2026-0119",
+      "doc_dt": "27-12-2026",
+      "doc_typ": "INV",
+      "action": "PENDING",
+      "action_dt": "05-02-2027",
+      "remarks": "awaiting goods receipt confirmation"
+    }
+  ]
+}
