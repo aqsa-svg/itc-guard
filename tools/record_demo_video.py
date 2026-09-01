@@ -194,6 +194,28 @@ def to_mp4(source: Path, target: Path) -> "Path | None":
     return target
 
 
+#: Where the poster frame is taken from. Chosen deliberately: the results
+#: are on screen, the loading overlay has gone, and the headline figure is
+#: the first thing a still frame shows. Earlier moments catch the spinner
+#: mid-fade; later ones land on a dense table that reads as noise at
+#: thumbnail size.
+POSTER_AT_SECONDS = 19
+
+
+def write_poster(source: Path, target: Path) -> "Path | None":
+    """A still for the video to show before anyone presses play."""
+    binary = _ffmpeg()
+    if binary is None:
+        return None
+    result = subprocess.run(
+        [binary, "-y", "-loglevel", "error",
+         "-ss", str(POSTER_AT_SECONDS), "-i", str(source),
+         "-frames:v", "1", "-q:v", "3", str(target)],
+        capture_output=True, text=True,
+    )
+    return target if result.returncode == 0 else None
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -210,6 +232,10 @@ def main() -> int:
     mp4 = to_mp4(webm, OUT / "itc-guard.mp4")
     if mp4:
         print(f"  {mp4.relative_to(ROOT)}  {mp4.stat().st_size / 1024:.0f} KB")
+        poster = write_poster(mp4, OUT / "poster.jpg")
+        if poster:
+            print(f"  {poster.relative_to(ROOT)}  "
+                  f"{poster.stat().st_size / 1024:.0f} KB")
     print(f"\n  recorded in {time.time() - started:.0f}s")
     return 0
 

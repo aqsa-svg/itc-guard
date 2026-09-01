@@ -163,6 +163,21 @@ function detectDemo() {
 
 function announceDemo() {
   document.body.classList.add('is-demo');
+  // The walkthrough is built here rather than sitting hidden in the markup:
+  // a browser fetches a <video> poster even when the element is hidden, which
+  // put a 404 in the console of every local run for a file only the published
+  // demo ships.
+  $('#walkthrough').innerHTML = `
+    <video controls muted loop playsinline preload="none"
+           poster="/poster.jpg" width="1280" height="720">
+      <source src="/itc-guard.mp4" type="video/mp4">
+    </video>
+    <figcaption>
+      Forty seconds, start to finish. Not a mock-up &mdash; a real browser
+      driving this app, recorded by <code>tools/record_demo_video.py</code>.
+      Every figure in it came out of the reconciliation engine.
+    </figcaption>`;
+  $('#walkthrough').hidden = false;
   $('#samples').innerHTML = `
     <button class="sample" data-sample="synthetic">
       <span class="row"><strong>Synthetic sample</strong>

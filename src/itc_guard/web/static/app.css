@@ -386,3 +386,51 @@ body.is-demo .privacy::after {
     " figures below were computed when the page was built.";
   color: var(--ink-3);
 }
+
+/* The walkthrough. Only the published demo carries the video file, so the
+   element ships hidden and is revealed by the same check that puts the page
+   into demo mode - never by guessing at whether a request would 404. */
+.walkthrough {
+  margin: 0 0 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.walkthrough video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--surface-2);
+}
+.walkthrough figcaption {
+  padding: .7rem .95rem;
+  font-size: .82rem;
+  color: var(--ink-2);
+  border-top: 1px solid var(--line);
+}
+.walkthrough figcaption code {
+  font-family: var(--mono);
+  font-size: .76rem;
+  background: var(--surface-2);
+  padding: .1rem .3rem;
+  border-radius: 4px;
+}
+
+/* Lede and walkthrough side by side, so the video is the first thing seen
+   without burying the thing it is a video of. Full width the video ran to
+   636px tall, which pushed every button below the fold - a demo nobody can
+   reach is worse than no video. */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+.hero .lede { margin-bottom: 0; }
+.hero .walkthrough { margin-bottom: 0; }
+@media (max-width: 940px) {
+  .hero { grid-template-columns: 1fr; gap: 1.25rem; }
+}

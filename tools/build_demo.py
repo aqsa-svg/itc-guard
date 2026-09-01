@@ -49,6 +49,7 @@ FIXTURES = ROOT / "tests" / "fixtures"
 REAL = FIXTURES / "real"
 STATIC = ROOT / "src" / "itc_guard" / "web" / "static"
 OUT = ROOT / "dist" / "demo"
+VIDEO = ROOT / "dist" / "video"
 
 #: A GSTIN, in the only shape a real one takes. Used to sweep the built
 #: output for identifiers belonging to the third-party sample.
@@ -84,6 +85,7 @@ DEPLOY_CONFIG = {
                     "value": (
                         "default-src 'self'; script-src 'self'; "
                         "style-src 'self'; img-src 'self' data:; "
+                        "media-src 'self'; "
                         "connect-src 'self'; form-action 'none'; "
                         "frame-ancestors 'none'; base-uri 'none'"
                     ),
@@ -157,6 +159,17 @@ def build() -> int:
 
     for name in ("app.css", "app.js"):
         shutil.copy2(STATIC / name, OUT / name)
+
+    # The walkthrough, if it has been recorded. Optional rather than required:
+    # a demo without the video is still a working demo, and failing the build
+    # over a missing convenience would be the wrong trade.
+    for name in ("itc-guard.mp4", "poster.jpg"):
+        source = VIDEO / name
+        if source.exists():
+            shutil.copy2(source, OUT / name)
+            print(f"  including {name} ({source.stat().st_size / 1024:.0f} KB)")
+        elif name == "itc-guard.mp4":
+            print("  no walkthrough video; run tools/record_demo_video.py")
 
     # The page is told what it is, rather than working it out from a failed
     # request. The local application serves the same file without this.

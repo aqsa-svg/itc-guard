@@ -90,7 +90,10 @@ def test_the_demo_has_no_server_to_upload_to():
     """A static build must not carry anything that looks like an endpoint."""
     assert not (DEMO / "api").exists()
     for path in DEMO.iterdir():
-        assert path.suffix in {".html", ".css", ".js", ".json", ".txt", ".xlsx"}, path
+        assert path.suffix in {
+            ".html", ".css", ".js", ".json", ".txt", ".xlsx",
+            ".mp4", ".webm", ".jpg",
+        }, path
 
 
 @needs_build
